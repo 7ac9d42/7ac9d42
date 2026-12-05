@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">7ac9d42&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 4330, Total Commits  : 770, Total PRs: 45, Total Issues: 16, Contributed to (last year): 10</desc>
+        <desc id="descId">Total Stars Earned: 4332, Total Commits  : 770, Total PRs: 45, Total Issues: 16, Contributed to (last year): 10</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 107.53748850423493;
+        stroke-dashoffset: 107.53705201642316;
       }
     }
   
